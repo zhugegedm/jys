@@ -1,0 +1,16 @@
+2022-12-05 01:02:09: {"control_status":"1","open_price":"17009.43000000","close_price":"17009.4294","direction":"-1"}
+2022-12-05 01:02:18: {"control_status":"1","open_price":"17009.43000000","close_price":"17009.4298","direction":"-1"}
+2022-12-05 01:04:07: {"control_status":"1","open_price":"17007.14000000","close_price":"17007.1392","direction":"-1"}
+2022-12-05 01:04:16: {"control_status":"1","open_price":"17007.14000000","close_price":"17007.1394","direction":"-1"}
+2022-12-05 01:04:19: {"control_status":"-1","open_price":"17007.14000000","close_price":17005,"direction":"-1"}
+2022-12-05 01:10:06: {"control_status":"-1","open_price":"16988.14000000","close_price":"16988.1409","direction":"-1","is_win":1}
+2022-12-05 01:12:12: {"control_status":"-1","open_price":"16986.87000000","close_price":"16986.8706","direction":"-1","is_win":1}
+2022-12-05 01:12:18: {"control_status":"1","open_price":"16986.88000000","close_price":16987.64,"direction":"-1","is_win":1}
+2022-12-05 01:24:50: {"control_status":"1","open_price":"16983.87000000","close_price":"16983.8695","direction":"-1","is_win":1}
+2022-12-05 01:24:56: {"control_status":"1","open_price":"16983.87000000","close_price":16990.61,"direction":"1","is_win":1}
+2022-12-05 01:25:02: {"control_status":"1","open_price":"16983.87000000","close_price":"16983.8697","direction":"-1","is_win":1}
+2022-12-05 01:25:08: {"control_status":"-1","open_price":"16983.99000000","close_price":16990.8,"direction":"-1","is_win":1}
+2022-12-05 01:25:26: {"control_status":"-1","open_price":"16989.99000000","close_price":"16989.9896","direction":"1","is_win":1}
+2022-12-05 01:26:29: {"control_status":"1","open_price":"16992.56000000","close_price":"16992.5597","direction":"-1","is_win":1}
+2022-12-05 01:26:38: {"control_status":"1","open_price":"16992.55000000","close_price":"16992.5490","direction":"-1","is_win":1}
+2022-12-05 01:26:48: {"control_status":"1","open_price":"16992.56000000","close_price":"16992.5596","direction":"-1","is_win":1}

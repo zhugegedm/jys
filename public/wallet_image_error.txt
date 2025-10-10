@@ -1,0 +1,112 @@
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:26 | address_type:1 | uid:861918 | mainCoinType: | address:
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:879 | address_type:1 | uid:861956 | mainCoinType: | address:
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:879 | address_type:1 | uid:861956 | mainCoinType: | address:
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:30 | address_type:1 | uid:861999 | mainCoinType: | address:
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:26 | address_type:1 | uid:861970 | mainCoinType: | address:
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:26 | address_type:1 | uid:861970 | mainCoinType: | address:
+array (
+  'headers' => 
+  array (
+  ),
+  'original' => 
+  array (
+    'data' => 
+    array (
+      'address' => '',
+    ),
+    'code' => 200,
+    'result_code' => 'SUCCESS',
+    'message' => 'SUCCESS',
+  ),
+  'exception' => NULL,
+) | coin_id:26 | address_type:1 | uid:861970 | mainCoinType: | address:

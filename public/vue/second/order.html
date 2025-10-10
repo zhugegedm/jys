@@ -1,0 +1,310 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <title>vue</title>
+        <meta name="format-detection" content="telephone=no, address=no" />
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+        <link rel="stylesheet" href="/vendors/dcat-admin/adminlte/adminlte.css?v1.7.8">
+        <link rel="stylesheet" href="/vendors/dcat-admin/vendors/css/vendors.min.css?v1.7.8">
+        <link rel="stylesheet" href="/vendors/dcat-admin/vendors/css/extensions/toastr.css?v1.7.8">
+        <link rel="stylesheet" href="/vendors/dcat-admin/vendors/css/tables/datatable/datatables.min.css?v1.7.8">
+        <link rel="stylesheet" href="/vendors/dcat-admin/dcat/css/dcat-app.css?v1.7.8">
+        <link rel="stylesheet" href="/static/css/nxcrm.css?v1.7.8">
+        <link rel="stylesheet" href="/vendors/dcat-admin/dcat/plugins/switchery/switchery.min.css?v1.7.8">
+        <link rel="stylesheet" href="//cdn.staticfile.org/element-ui/2.15.10/theme-chalk/index.min.css">
+
+        <script src="/vue/js/config.js?v=1.3"></script>
+        <script src="//cdn.staticfile.org/vue/2.6.14/vue.min.js"></script>
+        <script src="//cdn.staticfile.org/axios/0.21.1/axios.min.js"></script>
+        <script src="//cdn.staticfile.org/element-ui/2.15.10/index.min.js"></script>
+
+    </head>
+
+    <body>
+
+        <div id="app">
+            <div class="content-header">
+                <section class="content-header breadcrumbs-top">
+                    <h1 class=" float-left">
+                        <span class="text-capitalize">订单管理</span>
+                        <small>列表</small>
+                    </h1>
+                    <div class="clearfix"></div>
+                </section>
+            </div>
+
+            <!-- 列表 -->
+            <div class="content-body" id="app">
+
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="dcat-box custom-data-table dt-bootstrap4">
+
+                            <div class="custom-data-table-header">
+                                <div class="table-responsive">
+                                    <div class="top d-block clearfix p-0">
+                                        <button data-action="refresh" class="btn btn-primary grid-refresh btn-mini btn-outline" style="margin-right:3px" @click="ininData();getList();">
+                                            <i class="feather icon-refresh-cw"></i><span class="d-none d-sm-inline">&nbsp; 刷新</span>
+                                        </button>
+                                        <div class="btn-group filter-button-group dropdown" style="margin-right:3px" @click="formVisible = !formVisible">
+                                            <button class="btn btn-primary filter-btn-SYJf3zMx btn-outline">
+                                                <i class="feather icon-filter"></i><span class="d-none d-sm-inline">&nbsp;&nbsp;筛选</span>
+                                            </button>
+                                        </div>
+                                        <!-- <div class="pull-right" data-responsive-table-toolbar="grid-table">
+                                            <a href="/admin/contract-pair/create" class="btn btn-primary btn-outline">
+                                                <i class="feather icon-plus"></i><span class="d-none d-sm-inline">&nbsp;&nbsp;新增</span>
+                                            </a>
+                                        </div> -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div v-if="formVisible" class="filter-box card p-2  " style="padding-bottom: .5rem!important;margin-top: 10px;margin-bottom: 8px;box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.04);">
+                                <div class="card-body" style="padding:0" id="filter-boxfe8pgh8Y">
+                                    <div class="form-horizontal" pjax-container="" method="get">
+                                        <div class="btn-group">
+                                            <button class="btn btn-primary btn-sm btn-mini submit" @click="getList">
+                                                <i class="feather icon-search"></i><span class="d-none d-sm-inline">&nbsp;&nbsp;搜索</span>
+                                            </button>
+                                        </div>
+                                        <div class="btn-group btn-group-sm default btn-mini" style="margin-left:5px">
+                                            <a href="javascript:void(0);" class="reset btn btn-white btn-sm " @click="ininData();getList();">
+                                                <i class="feather icon-rotate-ccw"></i><span class="d-none d-sm-inline">&nbsp;&nbsp;重置</span>
+                                            </a>
+                                        </div>
+                                        <div class="row mt-1 mb-0">
+                                            <div class="filter-input col-sm-3 " style="">
+                                                <div class="form-group">
+                                                    <div class="input-group input-group-sm">
+                                                        <div class="input-group-prepend">
+                                                            <span class="input-group-text bg-white text-capitalize"><b>用户名</b></span>
+                                                        </div>
+                                                        <input type="text" class="form-control filter_column__symbol" placeholder="用户名" v-model="formValue.userName" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="table-responsive table-wrapper ">
+                                <table class="custom-data-table dataTable table dt-checkboxes-select" id="grid-table">
+                                    <thead>
+                                        <tr>
+                                            <th>用户ID</th>
+                                            <th>用户名</th>
+                                            <th>订单编号</th>
+                                            <th>交易对</th>
+                                            <th>购买金额</th>
+                                            <th>秒数</th>
+                                            <th>方向</th>
+                                            <th>下单点位</th>
+                                            <th>平仓点位</th>
+                                            <th>平仓状态</th>
+                                            <th>管控状态</th>
+                                            <th>结果状态</th>
+                                            <th>手续费</th>
+                                            <th>收益</th>
+                                            <th>平仓时间</th>
+                                            <th>创建时间</th>
+                                            <th class="grid__actions__" width="80">操作</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr v-for="(item,index) in listItems" :key="index">
+                                            <td>{{item.userId}}</td>
+                                            <td>{{item.userName}}</td>
+                                            <td>{{item.orderNo}}</td>
+                                            <td>{{item.symbol}}</td>
+                                            <td>{{item.price}}</td>
+                                            <td><span class="label" style="background:#5c6bc6">{{item.seconds}}</span></td>
+                                            <td>
+                                                <span v-if="item.direction == 1" class="label" style="background:#21b978">买涨</span>
+                                                <span v-if="item.direction == -1" class="label" style="background:#ea5455">买跌</span>
+                                            </td>
+                                            <td>{{item.openPrice}}</td>
+                                            <td>{{item.closePrice}}</td>
+                                            <td>
+                                                <span v-if="item.closeStatus == 1" style="color:#21b978">已平仓</span>
+                                                <span v-if="item.closeStatus == 0" style="color:#ea5455">未平仓</span>
+                                            </td>
+                                            <td>
+                                                <span v-if="item.controlStatus == -1"><i class="fa fa-circle" style="font-size: 13px;color: #ea5455"></i> 输</span>
+                                                <span v-if="item.controlStatus == 0"><i class="fa fa-circle" style="font-size: 13px;color: #999"></i> 默认</span>
+                                                <span v-if="item.controlStatus == 1"><i class="fa fa-circle" style="font-size: 13px;color: #21b978"></i> 赢</span>
+                                            </td>
+                                            <td>
+                                                <span v-if="item.status == -1" class="label" style="background:#ea5455">输</span>
+                                                <span v-if="item.status == 0" class="label" style="background:#999">平</span>
+                                                <span v-if="item.status == 1" class="label" style="background:#21b978">赢</span>
+                                            </td>
+                                            <td>{{item.serviceCharge}}</td>
+                                            <td>{{item.profit}}</td>
+                                            <td>{{item.closeTime}}</td>
+                                            <td>{{item.createdTime}}</td>
+                                            <td class="grid__actions__">
+                                                <el-dropdown v-if="item.closeStatus == 0">
+                                                    <span style="color: #37469e;">单控</span>
+                                                    <el-dropdown-menu slot="dropdown">
+                                                        <el-dropdown-item @click.native="setControlStatus(item.id,-1)">设成-输</el-dropdown-item>
+                                                        <el-dropdown-item @click.native="setControlStatus(item.id,0)">设成-默认</el-dropdown-item>
+                                                        <el-dropdown-item @click.native="setControlStatus(item.id,1)">设成-赢</el-dropdown-item>
+                                                    </el-dropdown-menu>
+                                                </el-dropdown>
+                                                <span style="color: #37469e;" @click="doDelete(item.id)">删除</span>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="box-footer clearfix " style="padding-bottom:5px;">
+                                <span class="d-none d-sm-inline" style="line-height:33px;color:#7c858e">总共 <b>{{listTotal}}</b> 条</span>
+                                <label class="pull-right d-none d-sm-inline" style="margin-right: 10px">
+                                    <el-pagination v-if="elpage" layout="prev, pager, next" :total="listTotal" :current-page="formValue.pageNum" @current-change="pageChange"></el-pagination>
+                                </label>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <script>
+            new Vue({
+                el: '#app',
+                data: {
+                    formVisible: true,
+                    formValue: {},
+
+                    firstI: 1,
+                    firstOrder: {},
+
+                    elpage: true,
+                    listLoading: false,
+                    listItems: [],
+                    listTotal: 0,
+                },
+                created() {
+                    this.ininData();
+
+                    getHAUTH(() => {
+                        this.getList();
+                        // this.timerOrder();
+                    })
+                },
+                mounted() {
+
+                },
+                methods: {
+                    ininData() {
+                        this.formValue = {
+                            pageNum: 1,
+                            pageSize: 10,
+                        }
+                    },
+                    getList() {
+                        axios.get(API + '/business/secondContract/list', {
+                            params: this.formValue,
+                            headers: {
+                                'Authorization': HAUTH
+                            }
+                        }).then((res) => {
+                            if (!res || !res.data || res.data.code != 200) {
+                                return
+                            }
+                            this.listItems = res.data.rows
+                            this.listTotal = res.data.total
+
+                            // // 第一个订单
+                            // if (this.formValue.pageNum == 1 && res.data.rows.length) {
+                            //     this.firstOrder = res.data.rows[0]
+                            // }
+                        }).catch((err) => {})
+                    },
+                    setControlStatus(id, status) {
+                        axios.get(API + '/business/secondContract/editControlStatus', {
+                            params: {
+                                id: id,
+                                status: status
+                            },
+                            headers: {
+                                'Authorization': HAUTH
+                            }
+                        }).then((res) => {
+                            this.getList()
+                        }).catch((err) => {})
+                    },
+                    doDelete(id) {
+                        this.$confirm('确定删除吗?').then(() => {
+                            axios.delete(API + '/business/secondContract/' + id, {
+                                params: {},
+                                headers: {
+                                    'Authorization': HAUTH
+                                }
+                            }).then((res) => {
+                                this.getList()
+                            }).catch((err) => {})
+                        }).catch(() => {})
+                    },
+                    pageChange(page) {
+                        if (!this.elpage) {
+                            return
+                        }
+
+                        this.elpage = false
+                        this.formValue.pageNum = page
+                        this.getList()
+
+                        setTimeout(() => {
+                            this.elpage = true
+                        }, 100)
+                    },
+                    timerOrder() {
+                        setTimeout(() => {
+                            this.firstI--
+                            axios.get(API + '/business/secondContract/list', {
+                                params: {
+                                    pageNum: 1,
+                                    pageSize: 1,
+                                },
+                                headers: {
+                                    'Authorization': HAUTH
+                                }
+                            }).then((res) => {
+                                if (!res || !res.data || res.data.code != 200) {
+                                    return
+                                }
+
+                                // 比对第一个订单
+                                if (res.data.rows && res.data.rows.length && this.firstOrder.id && res.data.rows[0].id != this.firstOrder.id) {
+                                    // console.log('新订单', this.firstI);
+                                    if (this.firstI <= 0) {
+                                        // console.log('新订单');
+                                        this.firstI = 10
+                                        var audio = parent.document.getElementById('audioID')
+                                        audio.src = '/vue/order.mp3';
+                                        audio.play()
+                                    }
+                                } else {
+                                    this.firstI = 1
+                                }
+                            }).catch((err) => {})
+                            this.timerOrder()
+                        }, 1000)
+                    },
+                },
+            })
+        </script>
+    </body>
+
+</html>
