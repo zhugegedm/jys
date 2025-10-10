@@ -1,6 +1,9 @@
 介绍 区块链源码后端总后台源码laravel代码
-![图片描述](./11.png)
+
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/d50c7c7c-b3b1-45ae-8593-e67ac17546fa/1.png)
+
 软件架构 laravel框架搭建源码，使用workerman作为k线系统。使用redis做为缓存技术支持
+
 演示地址：
 h5端：
 https://jysh5.jiaoys.top
@@ -138,17 +141,17 @@ Vue
 
 展示界面
 
-![图片描述](./1.png)
-![图片描述](./2.png)
-![图片描述](./3.png)
-![图片描述](./4.png)
-![图片描述](./5.png)
-![图片描述](./6.png)
-![图片描述](./7.png)
-![图片描述](./8.png)
-![图片描述](./9.png)
-![图片描述](./10.png)
-![图片描述](./12.png)
-![图片描述](./13.png)
-![图片描述](./14.png)
-![图片描述](./15.png)
+![3308F75D82008E215782B53A02616F7E.jpg](https://raw.gitcode.com/user-images/assets/7658055/2027b668-a8b7-4d08-aa80-776d321ce09d/3308F75D82008E215782B53A02616F7E.jpg '3308F75D82008E215782B53A02616F7E.jpg')![16A0E7A74CA5A098F7C98AB21D978DB2.jpg](https://raw.gitcode.com/user-images/assets/7658055/01a95682-d8f4-42a7-a6fa-becbdedd8981/16A0E7A74CA5A098F7C98AB21D978DB2.jpg '16A0E7A74CA5A098F7C98AB21D978DB2.jpg')![63ADB67C9EF24DE57AC7B14F12AB169A.jpg](https://raw.gitcode.com/user-images/assets/7658055/ca2880a9-9d2b-49ec-8b7a-e15ad8506f4c/63ADB67C9EF24DE57AC7B14F12AB169A.jpg '63ADB67C9EF24DE57AC7B14F12AB169A.jpg')![734568EB3C02A5EED46F08A62E250B7E.jpg](https://raw.gitcode.com/user-images/assets/7658055/703e2ef3-4ed9-446a-824b-07346bd501f3/734568EB3C02A5EED46F08A62E250B7E.jpg '734568EB3C02A5EED46F08A62E250B7E.jpg')![BE2465731B4F7644849D10E4525C1DA2.jpg](https://raw.gitcode.com/user-images/assets/7658055/a17f68e7-8c21-4fa6-a36a-edc805b8b880/BE2465731B4F7644849D10E4525C1DA2.jpg 'BE2465731B4F7644849D10E4525C1DA2.jpg')![D4E627864499DF6999D9592225D74D85.jpg](https://raw.gitcode.com/user-images/assets/7658055/ad4b735e-f0a2-4b50-a4c3-db14cbe267bd/D4E627864499DF6999D9592225D74D85.jpg 'D4E627864499DF6999D9592225D74D85.jpg')![90D4733027DFF2D24AF52DD6605FEF0C.jpg](https://raw.gitcode.com/user-images/assets/7658055/0d6b8f56-c703-48f0-9238-f0031e85f235/90D4733027DFF2D24AF52DD6605FEF0C.jpg '90D4733027DFF2D24AF52DD6605FEF0C.jpg')![DA4CB3429F1CC9F792BC99F70D94AD22.jpg](https://raw.gitcode.com/user-images/assets/7658055/03c85f9f-65bb-488f-82b7-7caa55fed169/DA4CB3429F1CC9F792BC99F70D94AD22.jpg 'DA4CB3429F1CC9F792BC99F70D94AD22.jpg')
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/2dfaf341-011f-47a5-a3f6-157900c83fa8/9.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/60bb56ea-4f67-4476-8eeb-0aedf52d8acc/10.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/e5cbb59d-ce6e-49a8-b8f4-aa5abe2d9284/11.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/887f0dc3-57a1-4412-ad2f-6fd45f46e98b/12.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/8631e432-1648-4950-8834-1baad761074b/13.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/64d8538a-66b6-40c4-a9c0-04c3db57e3d5/14.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/b638742e-4525-4b9a-847a-f30877d265c8/15.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/8c367112-c30d-4e5d-95c8-13f681eee464/16.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/bd05c597-489e-4ebc-8429-f4ae6c1cf2ef/17.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/6efa5685-f29c-4ce6-9d32-09b4d112ff64/19.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/7c85f645-64a6-458a-9102-ad74e9530c81/18.png)
+![图片描述](https://raw.gitcode.com/user-images/assets/7658055/90b5da36-6c79-4870-ad3a-262fb59920f9/20.png)
+ 
